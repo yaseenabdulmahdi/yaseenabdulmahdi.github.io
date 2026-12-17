@@ -1,0 +1,9 @@
+# Rewrite only real client routes. Unknown paths fall through to 404.html with
+# an actual 404 status instead of becoming soft 404s.
+/profile          /index.html   200
+/education        /index.html   200
+/experience       /index.html   200
+/projects         /index.html   200
+/skills           /index.html   200
+/certifications   /index.html   200
+/contact          /index.html   200

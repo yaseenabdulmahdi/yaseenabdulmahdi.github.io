@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--
+      NOTE: replace this base URL with the real deployed domain wherever it
+      appears (static defaults below, sitemap, robots, and JSON-LD).
+    -->
+    <!-- These tags are no-JS fallbacks describing the HOME page so link-preview
+         crawlers that don't run JavaScript still get a valid title/description.
+         For JavaScript crawlers, react-helmet-async (src/components/Seo.tsx)
+         overrides them per route and adds a per-page canonical + og:url.
+         The data-rh="true" marker means Helmet treats each tag below as one of
+         its own on the first client render and REPLACES it — so JS clients see
+         exactly one of each (no duplicates). Canonical/og:url are intentionally
+         omitted here so Helmet owns them exclusively. -->
+    <title>Yaseen Abdulmahdi — Telecommunications Engineering MSc Student</title>
+    <meta
+      data-rh="true"
+      name="description"
+      content="Yaseen Abdulmahdi studies Telecommunications Engineering at Politecnico di Milano. Explore his work in computer networking, routing and network automation."
+    />
+    <meta name="author" content="Yaseen Abdulmahdi" />
+    <meta name="theme-color" content="#F8F5F0" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <!-- Open Graph (home-page defaults; Helmet overrides title/description/url per page) -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Yaseen Abdulmahdi" />
+    <meta data-rh="true" property="og:title" content="Yaseen Abdulmahdi — Telecommunications Engineering MSc Student" />
+    <meta
+      data-rh="true"
+      property="og:description"
+      content="Yaseen Abdulmahdi studies Telecommunications Engineering at Politecnico di Milano. Explore his work in computer networking, routing and network automation."
+    />
+    <meta property="og:image" content="https://yaseenabdulmahdi.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Yaseen Abdulmahdi — Telecommunications Engineering MSc Student" />
+
+    <!-- Twitter / X (home-page defaults; Helmet overrides title/description per page) -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@AljuboryYaseen" />
+    <meta name="twitter:creator" content="@AljuboryYaseen" />
+    <meta data-rh="true" name="twitter:title" content="Yaseen Abdulmahdi — Telecommunications Engineering MSc Student" />
+    <meta
+      data-rh="true"
+      name="twitter:description"
+      content="Yaseen Abdulmahdi studies Telecommunications Engineering at Politecnico di Milano. Explore his work in computer networking, routing and network automation."
+    />
+    <meta name="twitter:image" content="https://yaseenabdulmahdi.github.io/og-image.png" />
+
+    <!-- schema.org Person (rich results / knowledge panel) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Yaseen Abdulmahdi",
+        "jobTitle": "Telecommunications Engineering MSc Student",
+        "url": "https://yaseenabdulmahdi.github.io/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Milan",
+          "addressCountry": "IT"
+        },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Politecnico di Milano" },
+          { "@type": "CollegeOrUniversity", "name": "Luiss Guido Carli" }
+        ],
+        "sameAs": [
+          "https://github.com/Imperium800",
+          "https://www.linkedin.com/in/yaseen-abdulmahdi-80525812a/",
+          "https://x.com/AljuboryYaseen"
+        ]
+      }
+    </script>
+
+    <!-- Avoid theme flash before React hydrates -->
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem('theme');
+        } catch (e) {
+          // Storage can be unavailable in restricted/private contexts.
+        }
+        var dark = stored === 'dark';
+        document.documentElement.classList.toggle('dark', dark);
+        var themeColor = document.querySelector('meta[name="theme-color"]');
+        if (themeColor) themeColor.setAttribute('content', dark ? '#191918' : '#F8F5F0');
+      })();
+    </script>
+
+    <!--
+      GitHub Pages SPA fallback decoder — pairs with public/404.html.
+      Restores the encoded deep-link path before the router boots. Harmless on
+      other hosts (Netlify/Vercel use their own rewrite configs instead).
+    -->
+    <script>
+      (function () {
+        var l = window.location;
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-BTlLzEfO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BynBP16k.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

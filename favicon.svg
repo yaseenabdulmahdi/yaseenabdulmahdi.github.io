@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yaseen Abdulmahdi monogram">
+  <rect width="64" height="64" rx="14" fill="#16213E" />
+  <text
+    x="50%"
+    y="50%"
+    dy="0.35em"
+    text-anchor="middle"
+    font-family="Manrope, Inter, system-ui, sans-serif"
+    font-size="30"
+    font-weight="800"
+    fill="#C8A96A"
+    letter-spacing="-1"
+  >YA</text>
+</svg>

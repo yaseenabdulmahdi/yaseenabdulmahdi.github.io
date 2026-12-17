@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Page not found · Yaseen Abdulmahdi</title>
+    <style>
+      body {
+        align-items: center;
+        background: #f7f4ee;
+        color: #111827;
+        display: flex;
+        font-family: system-ui, sans-serif;
+        justify-content: center;
+        margin: 0;
+        min-height: 100vh;
+        padding: 1.5rem;
+        text-align: center;
+      }
+      main { max-width: 32rem; }
+      h1 { font-size: 2rem; margin: 0 0 0.75rem; }
+      p { color: #636975; line-height: 1.6; }
+      a { color: #16213e; font-weight: 700; }
+    </style>
+    <!--
+      GitHub Pages SPA fallback (single-page-apps-for-github-pages technique).
+      GitHub Pages serves this 404.html for unknown paths; the script below
+      encodes the requested path and redirects to index.html, where a matching
+      snippet decodes it so BrowserRouter can render the right route.
+      pathSegmentsToKeep = 0 for a project served from the domain root.
+    -->
+    <script type="text/javascript">
+      var pathSegmentsToKeep = 0;
+      var l = window.location;
+      l.replace(
+        l.protocol +
+          '//' +
+          l.hostname +
+          (l.port ? ':' + l.port : '') +
+          l.pathname
+            .split('/')
+            .slice(0, 1 + pathSegmentsToKeep)
+            .join('/') +
+          '/?/' +
+          l.pathname
+            .slice(1)
+            .split('/')
+            .slice(pathSegmentsToKeep)
+            .join('/')
+            .replace(/&/g, '~and~') +
+          (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+          l.hash,
+      );
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>Page not found</h1>
+      <p>The page you requested does not exist. <a href="/">Return to the home page</a>.</p>
+    </main>
+  </body>
+</html>

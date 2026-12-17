@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Yaseen Abdulmahdi — Telecommunications Engineering MSc Student">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120" />
+      <stop offset="1" stop-color="#16213E" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+
+  <!-- champagne hairline frame -->
+  <rect x="40" y="40" width="1120" height="550" rx="24" fill="none" stroke="#C8A96A" stroke-opacity="0.5" stroke-width="2" />
+
+  <!-- monogram chip -->
+  <rect x="96" y="96" width="96" height="96" rx="22" fill="#C8A96A" />
+  <text x="144" y="144" dy="0.35em" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="46" font-weight="800" fill="#0B1120" letter-spacing="-1">YA</text>
+
+  <!-- name -->
+  <text x="96" y="328" font-family="Inter, Arial, sans-serif" font-size="80" font-weight="700" fill="#F8FAFC" letter-spacing="-2">Yaseen Abdulmahdi</text>
+
+  <!-- headline -->
+  <text x="100" y="400" font-family="Inter, sans-serif" font-size="38" font-weight="600" fill="#9DB7D5">Telecommunications Engineering MSc Student</text>
+
+  <!-- secondary -->
+  <text x="100" y="450" font-family="Inter, sans-serif" font-size="30" font-weight="500" fill="#A1A1AA">Management &amp; Computer Science Graduate · Milan, Italy</text>
+
+  <!-- accent rule -->
+  <rect x="100" y="496" width="120" height="5" rx="2.5" fill="#C8A96A" />
+</svg>
